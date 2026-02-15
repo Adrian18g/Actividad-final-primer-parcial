@@ -1,0 +1,11 @@
+C:\Users\18099\Calidad_software\PruebasCalidadSoftware\src\UserManagement\bin\Debug\net10.0\UserManagement.deps.json
+C:\Users\18099\Calidad_software\PruebasCalidadSoftware\src\UserManagement\bin\Debug\net10.0\UserManagement.dll
+C:\Users\18099\Calidad_software\PruebasCalidadSoftware\src\UserManagement\bin\Debug\net10.0\UserManagement.pdb
+C:\Users\18099\Calidad_software\PruebasCalidadSoftware\src\UserManagement\obj\Debug\net10.0\UserManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\18099\Calidad_software\PruebasCalidadSoftware\src\UserManagement\obj\Debug\net10.0\UserManagement.AssemblyInfoInputs.cache
+C:\Users\18099\Calidad_software\PruebasCalidadSoftware\src\UserManagement\obj\Debug\net10.0\UserManagement.AssemblyInfo.cs
+C:\Users\18099\Calidad_software\PruebasCalidadSoftware\src\UserManagement\obj\Debug\net10.0\UserManagement.csproj.CoreCompileInputs.cache
+C:\Users\18099\Calidad_software\PruebasCalidadSoftware\src\UserManagement\obj\Debug\net10.0\UserManagement.dll
+C:\Users\18099\Calidad_software\PruebasCalidadSoftware\src\UserManagement\obj\Debug\net10.0\refint\UserManagement.dll
+C:\Users\18099\Calidad_software\PruebasCalidadSoftware\src\UserManagement\obj\Debug\net10.0\UserManagement.pdb
+C:\Users\18099\Calidad_software\PruebasCalidadSoftware\src\UserManagement\obj\Debug\net10.0\ref\UserManagement.dll
